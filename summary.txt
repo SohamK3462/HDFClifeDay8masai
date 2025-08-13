@@ -1,0 +1,29 @@
+INSURANCE CLAIMS PROCESSING SUMMARY REPORT
+==========================================
+
+Processing completed at: 2025-08-14T02:25:56.226135
+Total wall-clock time: 32.08 seconds
+
+CLAIMS STATISTICS:
+  Total unique claims processed: 25
+  Approved claims: 16
+  Escalated claims: 5
+  Rejected claims: 4
+  Still processing: 0
+
+FINANCIAL SUMMARY:
+  Total amount paid (Approved): ₹2,097,256
+  Average claim amount: ₹122,815.48
+
+PROCESSING EFFICIENCY:
+  Average processing attempts per claim: 2.36
+  Success rate: 64.0%
+
+FRAUD DETECTION:
+  Suspicious claims detected: 0
+  Fraud detection rate: 0.00%
+
+STATUS BREAKDOWN:
+  APPROVED: 16 (64.0%)
+  ESCALATED: 5 (20.0%)
+  REJECTED: 4 (16.0%)
